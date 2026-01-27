@@ -22,7 +22,7 @@
     "homepage": "https://github.com/ycookies/filament-nav-manager",
     "support": {
         "issues": "https://github.com/ycookies/filament-nav-manager/issues",
-        "source": "https://github.com/ycookies/filament-nav-manager"
+        "source": "1."
     },
     "license": "MIT",
     "authors": [
@@ -35,8 +35,7 @@
     "require": {
         "php": "^8.2",
         "filament/filament": "^4.0|^5.0",
-        "guava/filament-icon-picker": "^3.0",
-        "spatie/laravel-package-tools": "^1.15.0"
+        "guava/filament-icon-picker": "^3.0|^4.0"
     },
     "require-dev": {
         "laravel/pint": "^1.0",
